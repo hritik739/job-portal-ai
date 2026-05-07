@@ -1,0 +1,1 @@
+import React from 'react';import {cn} from '@/lib/utils';export function Button({className='',children,...props}){return <button className={cn('btn btn-primary disabled:opacity-60',className)} {...props}>{children}</button>}
